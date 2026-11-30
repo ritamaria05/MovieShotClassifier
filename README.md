@@ -19,18 +19,18 @@ python -m pip install -r demo_requirements.txt
 
 ### macOS
 
-Install [Python 3.12](https://www.python.org/downloads/), then run in Terminal:
+Install [Python 3.12](https://www.python.org/downloads/) or higher, then run in Terminal:
 
 ```bash
 cd "/path/to/MovieShotClassifier"
-python3.12 -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r demo_requirements.txt
 ```
 
 ### Windows
 
-Install [Python 3.12](https://www.python.org/downloads/), then run in Command Prompt:
+Install [Python 3.12](https://www.python.org/downloads/) or higher, then run in Command Prompt:
 
 ```cmd
 cd /d "C:\path\to\MovieShotClassifier"
